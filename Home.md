@@ -34,7 +34,7 @@
    * stack-pack-api, 
    * stack-pack-app
 10. Clone stack-demo into the root of your folder structure
-11. cd stack-pack/stack-pack-dev run node swap.js local
+11. cd stack-pack/stack-pack-dev/src and  run node swap.js local
 12. Before running npm install in stack-demo/api and stack-demo/app, remove the package-lock.json files in those directories (rm package-lock.json) and run npm install
 13. Copy the .env file provided into stack-demo/api
 14. You should be able to run npm start in stack-demo/api and stack-demo/app to start the app
