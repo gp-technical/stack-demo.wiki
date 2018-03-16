@@ -1,8 +1,8 @@
-# Guide to getting the stack-demo app working# 
+# Guide to getting the stack-demo app working 
 
-### Feel free to add or comment in this wiki page if yuo have problems or different solutions
+### This is a work in progress. Sometimes new users will have issues which haven't been encountered previously. Feel free to add or comment in this wiki page if you have problems or different solutions.
 
-1. You'll need to get a copy of the dotenv (.env) file from someone at GoodPractice see the current README.md for details.
+1. You'll need to get a copy of the dotenv (.env) file from someone at GoodPractice see the current stack-demo README.md for details.
 2. Create the following directory structure cd root mkdir stack-pack
 3. cd stack-pack and git clone the following from the gp-technical repositories, 
    stack-pack-api, 
