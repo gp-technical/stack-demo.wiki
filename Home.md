@@ -21,17 +21,17 @@
    modules. This is done before an npm install step.
 6. cd stack-pack/stack-pack-api
 7. Run node swap.js local
-8. In the following order run npm isnatll in the root of each directory 
-   stack-pack-mongo, 
-   stack-pack-dev,  
-   stack- pack-components, 
-   stack-pack-request, 
-   stack-pack-util, 
-   stack-pack-aws, 
-   stack-pack-file, 
-   stack-pack-gpapi,
-   stack-pack-api, 
-   stack-pack-app
+8. In the following order run npm install in the root of each directory 
+   * stack-pack-mongo, 
+   * stack-pack-dev,  
+   * stack- pack-components, 
+   * stack-pack-request, 
+   * stack-pack-util, 
+   * stack-pack-aws, 
+   * stack-pack-file, 
+   * stack-pack-gpapi,
+   * stack-pack-api, 
+   * stack-pack-app
 9. Clone stack-demo into the root of your folder structure
 10. cd stack-pack/stack-pack-dev run node swap.js local
 11. Before running npm install in stack-demo/api and stack-demo/app, remove the package-lock.json files in those directories (rm package-lock.json) and run npm install
