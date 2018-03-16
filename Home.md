@@ -39,7 +39,7 @@
 13. You should be able to run npm start in stack-demo/api and stack-demo/app to start the app
 
 Note:
-You may get an error thorn when running npm start in stack-demo/api . Just run npm start again and the app should start.
+You may get an error thrown when running npm start in stack-demo/api . Just run npm start again and the app should start.
 
 
 
